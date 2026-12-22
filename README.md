@@ -59,7 +59,7 @@ Write research documents in Markdown, and use `YYYY-MM-DD` dates.
 
 | Record | Example |
 | --- | --- |
-| Person | `Jiang Xueqin.md` |
+| Person | `Example Person.md` |
 | Prediction | `2026-12-22 - Predicted Event.md` (date the prediction was made public) |
 | Model | `Game Theory.md` |
 | Evaluation | `2028-01-15 - Prediction Evaluation.md` (date of the evaluation) |
@@ -80,7 +80,7 @@ Replace "Predicted Event" and "Prediction" with a short, specific title. Avoid c
 **Linking:** use relative paths with forward slashes, and write spaces as `%20`. For example, from a record in a `02 - Predictions` subject folder:
 
 ```markdown
-[Jiang Xueqin](../../01%20-%20People%20&%20Sources/People/Jiang%20Xueqin.md)
+[Example Person](../../01%20-%20People%20&%20Sources/People/Example%20Person.md)
 ```
 
 **Moving or renaming files:** update the links that point to them in the same commit.
