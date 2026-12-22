@@ -1,0 +1,18 @@
+# Only system, editor and temporary files belong here.
+# Never ignore research formats (.md, .txt, .pdf, .srt, .vtt, .docx, media, etc.).
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Office lock files
+~$*
+
+# Editor state and swap files
+.vscode/
+.idea/
+.obsidian/workspace*.json
+*.swp
