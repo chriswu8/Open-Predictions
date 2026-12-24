@@ -42,7 +42,7 @@ Notes on a model or theory go in a flat `Models/` folder, one file per model. Cr
    ```
 
 3. Below the header, add the exact quote, then the context, assumptions, and supporting arguments, then your interpretation in its own section.
-4. When the prediction can be checked, add a file in `Evaluations/`, dated by when you checked it. Include the evidence, your judgment, and any remaining uncertainty. Link the two files and update the status.
+4. When the prediction can be checked, add a file in `Evaluations/`, dated by when you checked it. Include the evidence, your judgment, and any remaining uncertainty. Link the two files and update the status. Use `correct`, `partly correct`, or `wrong`.
 
 If a full transcript is worth keeping, save it next to the profile as `People/Example Person - YYYY-MM-DD - Source title.md`.
 
