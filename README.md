@@ -1,90 +1,59 @@
 # Open Predictions
 
-Open Predictions is a research project documenting public predictions about the future, including their authors, timelines, contexts, and assumptions. It is a linked knowledge base, designed so that a prediction can be revisited and evaluated years after it was made.
+Open Predictions is a research project documenting public predictions about the future, including their authors, timelines, contexts, and assumptions. It helps show whose predictions hold up, which models best explain the world, and under what circumstances they work.
 
-## Objectives
+## Find a prediction
 
-- Record public predictions accurately, with sources that can be checked.
-- Evaluate them against what actually happened.
-- Identify whose predictions hold up, which models best explain the world, and under what circumstances they work.
-- Understand how human decisions, societal forces, and external events shape outcomes.
-
-## Structure
-
-| Folder | Purpose |
-| --- | --- |
-| [01 - People & Sources](01%20-%20People%20&%20Sources/) | Who made the predictions, and the videos, podcasts, books, articles, and transcripts they come from. |
-| [02 - Predictions](02%20-%20Predictions/) | One record per prediction, filed by subject. |
-| [03 - Models & Frameworks](03%20-%20Models%20&%20Frameworks/) | The theories, mechanisms, and assumptions behind predictions, and how models compare. |
-| [04 - Outcomes & Evaluation](04%20-%20Outcomes%20&%20Evaluation/) | What happened, how each prediction fared, track records, and why predictions failed. |
-| [05 - Synthesis & Insights](05%20-%20Synthesis%20&%20Insights/) | Patterns, trends, and lessons drawn from across the records. |
-
-## How records relate
+Open [Predictions](Predictions/), then the person's folder. Files are named by date, so they sort in order.
 
 ```text
-Person -> Source -> Prediction -> Outcome -> Evaluation -> Synthesis
-                        ^                        |
-                        |                        v
-                      Model <----- evidence for or against
+People/
+  Example Person.md
+Predictions/
+  Example Person/
+    2026-12-22 - Short label.md
+Evaluations/
+  2028-01-15 - Example Person - Short label.md
 ```
 
-A person makes a prediction in a source. A model explains the reasoning behind it. An evaluation compares the prediction with observed outcomes, which adds to the person's track record and to the evidence about the model.
-
-The prediction record is the hub: it links to its person, source, and models, and later to its outcomes and evaluation.
-
-## Principles
-
-1. **Preserve original statements.** Quote the original wording, and keep interpretation in a separate section.
-2. **Separate people, predictions, and models.** A prediction states an expected outcome; a model explains why it is expected. Each gets its own record.
-3. **Preserve context.** Record dates, expected timelines, circumstances, assumptions, and supporting arguments.
-4. **Track outcomes.** Every prediction should eventually link to observed events and an evaluation.
-5. **Store once, link elsewhere.** Keep information in one place and reference it with relative links.
-6. **Never rewrite history.** Do not alter an original prediction after the fact. Record later revisions separately, with their own date and source.
-
-## Record contents
-
-| Record | Include |
+| Folder | Contents |
 | --- | --- |
-| Person | Background, areas of focus, and links to sources and predictions |
-| Source | Title, creator, publication date, URL, and links to any transcript |
-| Prediction | Exact quote, person, source URL, publication date, timestamp or page, expected timeline, context, assumptions, supporting arguments, interpretation, related models, and status |
-| Model | Core claims, mechanisms, assumptions, conditions where it applies, and related predictions |
-| Evaluation | Link to the prediction, evaluation date, observed evidence, judgment with reasoning, and remaining uncertainty |
+| [People](People/) | One profile per person: background, sources (videos, podcasts, books, articles), and track record. |
+| [Predictions](Predictions/) | One folder per person, with one file per prediction. |
+| [Evaluations](Evaluations/) | One file per check of a prediction against what happened. |
 
-Mark unknown details as unknown rather than guessing.
+To find predictions by topic, search the files for `Topic:`.
 
-## Naming
+Notes on a model or theory go in a flat `Models/` folder, one file per model. Create it when the first note is written.
 
-Write research documents in Markdown, and use `YYYY-MM-DD` dates.
+## Add a prediction
 
-| Record | Example |
-| --- | --- |
-| Person | `Example Person.md` |
-| Prediction | `2026-12-22 - Predicted Event.md` (date the prediction was made public) |
-| Model | `Game Theory.md` |
-| Evaluation | `2028-01-15 - Prediction Evaluation.md` (date of the evaluation) |
+1. Create the person's profile in `People/` if there isn't one, and list the source there.
+2. Add a file in `Predictions/<Person>/`, dated by when the prediction was made public. Start it with this header:
 
-Replace "Predicted Event" and "Prediction" with a short, specific title. Avoid characters that Windows does not allow in file names: `< > : " / \ | ? *`.
+   ```markdown
+   - Person: [Example Person](../../People/Example%20Person.md)
+   - Topic:
+   - Made public: YYYY-MM-DD
+   - Expected by:
+   - Source: title, URL, and timestamp or page
+   - Model:
+   - Status: open
+   ```
 
-## Using and maintaining the knowledge base
+3. Below the header, add the exact quote, then the context, assumptions, and supporting arguments, then your interpretation in its own section.
+4. When the prediction can be checked, add a file in `Evaluations/`, dated by when you checked it. Include the evidence, your judgment, and any remaining uncertainty. Link the two files and update the status.
 
-**Finding things:** start from a person to see their predictions, from a subject folder in `02 - Predictions` to browse by topic, or from a model to see where it has been applied.
+If a full transcript is worth keeping, save it next to the profile as `People/Example Person - YYYY-MM-DD - Source title.md`.
 
-**Adding a prediction:**
+## Rules
 
-1. Add or find the person and source in `01 - People & Sources`.
-2. Create the prediction record in the best-fitting subject folder. If it spans subjects, file it once and link to it.
-3. Link the relevant models, creating profiles where needed.
-4. When the timeline passes, record the outcome and evaluation in `04 - Outcomes & Evaluation`, then link them from the prediction.
+- **Quote the original wording.** Never replace it with a paraphrase.
+- **Never rewrite a prediction later.** Record revisions as new predictions, with their own date and source.
+- **Keep people, predictions, and models in separate files.** A prediction says what will happen; a model explains why.
+- **Store information once** and link to it. Use relative links, with spaces written as `%20`.
+- **Mark unknown details as unknown.** Do not guess.
+- **Use Markdown files and `YYYY-MM-DD` dates.** Avoid `< > : " / \ | ? *` in file names.
+- **Start every commit message with a past-tense verb**, such as `Added` or `Revised`.
 
-**Linking:** use relative paths with forward slashes, and write spaces as `%20`. For example, from a record in a `02 - Predictions` subject folder:
-
-```markdown
-[Example Person](../../01%20-%20People%20&%20Sources/People/Example%20Person.md)
-```
-
-**Moving or renaming files:** update the links that point to them in the same commit.
-
-**Commits:** begin every message with a past-tense verb, such as `Added`, `Documented`, or `Revised`.
-
-The empty `.gitkeep` files exist only because Git does not track empty folders. Delete one once its folder has content.
+The `.gitkeep` files only keep empty folders in Git. Delete each one once its folder has content.
