@@ -1,0 +1,17 @@
+# Ray Kurzweil
+
+## Background
+
+Author, inventor and futurist, best known for predicting a "Singularity", when AI changes the world beyond recognition ([episode introduction](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2022-09-17_ray-kurzweil.txt)).
+
+## Track record
+
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+
+| Made public | Prediction | Status |
+| --- | --- | --- |
+| 2022-09-17 | [Computer passes a serious Turing test by 2029](../Predictions/Ray%20Kurzweil/2022-09-17%20-%20Computer%20passes%20a%20serious%20Turing%20test%20by%202029.md) | open |
+
+## Sources
+
+- [Lex Fridman Podcast: #321 – Ray Kurzweil: Singularity, Superintelligence, and Immortality](https://lexfridman.com/ray-kurzweil), 2022-09-17 ([transcript](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2022-09-17_ray-kurzweil.txt))
