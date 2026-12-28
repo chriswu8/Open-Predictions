@@ -14,7 +14,7 @@ Critics say he relies on selective historical analogies and does not show his ga
 
 ## Track record
 
-As of 2026-12-28: 3 correct, 2 partly correct, 5 wrong, 5 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 3 correct, 2 partly correct, 5 wrong, 6 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
@@ -32,6 +32,7 @@ As of 2026-12-28: 3 correct, 2 partly correct, 5 wrong, 5 open. These are select
 | 2026-03-10 | [US sends ground troops into Iran](../Predictions/Jiang%20Xueqin/2026-03-10%20-%20US%20sends%20ground%20troops%20into%20Iran.md) | open |
 | 2026-03-10 | [Al-Aqsa Mosque destroyed](../Predictions/Jiang%20Xueqin/2026-03-10%20-%20Al-Aqsa%20Mosque%20destroyed.md) | open |
 | 2026-03-16 | [Maduro says Democrats stole the 2020 election](../Predictions/Jiang%20Xueqin/2026-03-16%20-%20Maduro%20says%20Democrats%20stole%20the%202020%20election.md) | wrong |
+| 2026-05-07 | [Trump gets a third term](../Predictions/Jiang%20Xueqin/2026-05-07%20-%20Trump%20gets%20a%20third%20term.md) | open |
 | 2026-05-14 | [US-China grand bargain by tomorrow](../Predictions/Jiang%20Xueqin/2026-05-14%20-%20US-China%20grand%20bargain%20by%20tomorrow.md) | wrong |
 
 ## Checked and left out
