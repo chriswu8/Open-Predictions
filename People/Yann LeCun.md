@@ -6,11 +6,12 @@ AI researcher, professor at NYU and Turing Award winner. He was chief AI scienti
 
 ## Track record
 
-As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2024-03-07 | [AI that plans its answers within a few years](../Predictions/Yann%20LeCun/2024-03-07%20-%20AI%20that%20plans%20its%20answers%20within%20a%20few%20years.md) | open |
+| 2024-03-07 | [Millions of humanoid robots, but not soon](../Predictions/Yann%20LeCun/2024-03-07%20-%20Millions%20of%20humanoid%20robots,%20but%20not%20soon.md) | open |
 
 ## Sources
 
