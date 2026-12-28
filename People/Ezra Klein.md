@@ -6,11 +6,12 @@ New York Times columnist, host of The Ezra Klein Show, and co-author of Abundanc
 
 ## Track record
 
-As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2025-03-26 | [Voters want something different by 2028](../Predictions/Ezra%20Klein/2025-03-26%20-%20Voters%20want%20something%20different%20by%202028.md) | open |
+| 2025-03-26 | [Many new Trump supporters change their minds by 2028](../Predictions/Ezra%20Klein/2025-03-26%20-%20Many%20new%20Trump%20supporters%20change%20their%20minds%20by%202028.md) | open |
 
 ## Sources
 
