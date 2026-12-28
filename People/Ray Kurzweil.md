@@ -6,12 +6,13 @@ Author, inventor and futurist, best known for predicting a "Singularity", when A
 
 ## Track record
 
-As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 3 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2022-09-17 | [Computer passes a serious Turing test by 2029](../Predictions/Ray%20Kurzweil/2022-09-17%20-%20Computer%20passes%20a%20serious%20Turing%20test%20by%202029.md) | open |
 | 2022-09-17 | [Many people see AI as conscious by 2029](../Predictions/Ray%20Kurzweil/2022-09-17%20-%20Many%20people%20see%20AI%20as%20conscious%20by%202029.md) | open |
+| 2022-09-17 | [Brains connected to the cloud in the 2030s](../Predictions/Ray%20Kurzweil/2022-09-17%20-%20Brains%20connected%20to%20the%20cloud%20in%20the%202030s.md) | open |
 
 ## Sources
 
