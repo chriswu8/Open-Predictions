@@ -14,7 +14,7 @@ Critics say he relies on selective historical analogies and does not show his ga
 
 ## Track record
 
-As of 2026-12-28: 3 correct, 2 partly correct, 4 wrong, 4 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 3 correct, 2 partly correct, 4 wrong, 5 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
@@ -29,6 +29,7 @@ As of 2026-12-28: 3 correct, 2 partly correct, 4 wrong, 4 open. These are select
 | 2025-07-18 | [China and Russia fall out](../Predictions/Jiang%20Xueqin/2025-07-18%20-%20China%20and%20Russia%20fall%20out.md) | open |
 | 2025-10-01 | [Israel resumes strikes on Iran within two weeks](../Predictions/Jiang%20Xueqin/2025-10-01%20-%20Israel%20resumes%20strikes%20on%20Iran%20within%20two%20weeks.md) | wrong |
 | 2025-12-13 | [Limited US war with Venezuela](../Predictions/Jiang%20Xueqin/2025-12-13%20-%20Limited%20US%20war%20with%20Venezuela.md) | partly correct |
+| 2026-03-10 | [US sends ground troops into Iran](../Predictions/Jiang%20Xueqin/2026-03-10%20-%20US%20sends%20ground%20troops%20into%20Iran.md) | open |
 | 2026-03-10 | [Al-Aqsa Mosque destroyed](../Predictions/Jiang%20Xueqin/2026-03-10%20-%20Al-Aqsa%20Mosque%20destroyed.md) | open |
 | 2026-05-14 | [US-China grand bargain by tomorrow](../Predictions/Jiang%20Xueqin/2026-05-14%20-%20US-China%20grand%20bargain%20by%20tomorrow.md) | wrong |
 
