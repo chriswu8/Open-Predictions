@@ -1,0 +1,17 @@
+# Michio Kaku
+
+## Background
+
+Theoretical physicist, professor at the City College of New York, and author of popular books about science and the future ([episode introduction](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2019-10-22_michio-kaku.txt)).
+
+## Track record
+
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+
+| Made public | Prediction | Status |
+| --- | --- | --- |
+| 2019-10-22 | [Signals from an alien civilization this century](../Predictions/Michio%20Kaku/2019-10-22%20-%20Signals%20from%20an%20alien%20civilization%20this%20century.md) | open |
+
+## Sources
+
+- [Lex Fridman Podcast: Michio Kaku: Future of Humans, Aliens, Space Travel & Physics](https://lexfridman.com/michio-kaku), 2019-10-22 ([transcript](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2019-10-22_michio-kaku.txt))
