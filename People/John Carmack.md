@@ -6,11 +6,12 @@ Programmer who co-founded id Software and led the programming of Doom and Quake 
 
 ## Track record
 
-As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2022-08-04 | [No humans on Mars by 2030](../Predictions/John%20Carmack/2022-08-04%20-%20No%20humans%20on%20Mars%20by%202030.md) | open |
+| 2022-08-04 | [Signs of human-level AI by 2030](../Predictions/John%20Carmack/2022-08-04%20-%20Signs%20of%20human-level%20AI%20by%202030.md) | open |
 
 ## Sources
 
