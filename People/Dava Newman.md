@@ -1,0 +1,17 @@
+# Dava Newman
+
+## Background
+
+Professor at MIT, former deputy administrator of NASA, and lead researcher on four space flight missions. She designs space suits ([episode introduction](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2019-11-22_dava-newman.txt)).
+
+## Track record
+
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+
+| Made public | Prediction | Status |
+| --- | --- | --- |
+| 2019-11-22 | [Evidence of past life on Mars within a decade](../Predictions/Dava%20Newman/2019-11-22%20-%20Evidence%20of%20past%20life%20on%20Mars%20within%20a%20decade.md) | open |
+
+## Sources
+
+- [Lex Fridman Podcast: Dava Newman: Space Exploration, Space Suits, and Life on Mars](https://lexfridman.com/dava-newman), 2019-11-22 ([transcript](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2019-11-22_dava-newman.txt))
