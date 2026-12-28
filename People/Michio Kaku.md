@@ -6,11 +6,12 @@ Theoretical physicist, professor at the City College of New York, and author of 
 
 ## Track record
 
-As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2019-10-22 | [Signals from an alien civilization this century](../Predictions/Michio%20Kaku/2019-10-22%20-%20Signals%20from%20an%20alien%20civilization%20this%20century.md) | open |
+| 2019-10-22 | [Robots as smart as a monkey by 2100](../Predictions/Michio%20Kaku/2019-10-22%20-%20Robots%20as%20smart%20as%20a%20monkey%20by%202100.md) | open |
 
 ## Sources
 
