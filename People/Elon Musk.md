@@ -10,7 +10,7 @@ Most of his predictions are dates for his own companies' products, so he partly 
 
 ## Track record
 
-As of 2026-12-28: 2 correct, 0 partly correct, 7 wrong, 7 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 2 correct, 0 partly correct, 7 wrong, 8 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
@@ -30,6 +30,7 @@ As of 2026-12-28: 2 correct, 0 partly correct, 7 wrong, 7 open. These are select
 | 2026-12-06 | [Starship lands on Mars within six years](../Predictions/Elon%20Musk/2026-12-06%20-%20Starship%20lands%20on%20Mars%20within%20six%20years.md) | open |
 | 2026-12-07 | [First Starship launch from Florida in January 2027](../Predictions/Elon%20Musk/2026-12-07%20-%20First%20Starship%20launch%20from%20Florida%20in%20January%202027.md) | open |
 | 2026-12-15 | [China's solar power passes coal in 3 or 4 years](../Predictions/Elon%20Musk/2026-12-15%20-%20China's%20solar%20power%20passes%20coal%20in%203%20or%204%20years.md) | open |
+| 2026-12-25 | [AI beats almost all humans at everything in 2027](../Predictions/Elon%20Musk/2026-12-25%20-%20AI%20beats%20almost%20all%20humans%20at%20everything%20in%202027.md) | open |
 
 ## Checked and left out
 
