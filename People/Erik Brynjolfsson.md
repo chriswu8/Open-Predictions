@@ -6,11 +6,12 @@ Economist at Stanford, director of its Digital Economy Lab, and co-author of The
 
 ## Track record
 
-As of 2026-12-28: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-28: 1 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2020-11-25 | [Many human jobs stay out of reach of machines for years](../Predictions/Erik%20Brynjolfsson/2020-11-25%20-%20Many%20human%20jobs%20stay%20out%20of%20reach%20of%20machines%20for%20years.md) | open |
+| 2020-11-25 | [Remote work will not snap back after COVID](../Predictions/Erik%20Brynjolfsson/2020-11-25%20-%20Remote%20work%20will%20not%20snap%20back%20after%20COVID.md) | correct |
 
 ## Sources
 
