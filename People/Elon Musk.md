@@ -10,10 +10,11 @@ Most of his predictions are dates for his own companies' products, so he partly 
 
 ## Track record
 
-As of 2026-12-28: 2 correct, 0 partly correct, 7 wrong, 8 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-29: 2 correct, 0 partly correct, 7 wrong, 9 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
+| 2013-02-28 | [Solar is the top US power source by about 2031](../Predictions/Elon%20Musk/2013-02-28%20-%20Solar%20is%20the%20top%20US%20power%20source%20by%20about%202031.md) | open |
 | 2016-06-01 | [People launched to Mars in 2024](../Predictions/Elon%20Musk/2016-06-01%20-%20People%20launched%20to%20Mars%20in%202024.md) | wrong |
 | 2017-03-10 | [South Australia battery in 100 days](../Predictions/Elon%20Musk/2017-03-10%20-%20South%20Australia%20battery%20in%20100%20days.md) | correct |
 | 2017-04-28 | [Tesla drives itself across the US in 2017](../Predictions/Elon%20Musk/2017-04-28%20-%20Tesla%20drives%20itself%20across%20the%20US%20in%202017.md) | wrong |
@@ -42,3 +43,4 @@ As of 2026-12-28: 2 correct, 0 partly correct, 7 wrong, 8 open. These are select
 - [@elonmusk on X](https://x.com/elonmusk): his own posts. Wording of posts up to 2020 was checked in an independent [tweet archive](https://github.com/saaz742/Elon-Musk-Tweets).
 - Interviews, talks and earnings calls, linked in each prediction. Talks were checked through published quotes or transcripts, not by listening to the recordings.
 - [Two Weeks](https://twoweeks.lol/): independent tracker, used to find candidates and original sources.
+- [The mind behind Tesla, SpaceX, SolarCity ...](https://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity), talk at TED2013, 2013-02-28 ([transcript copy](https://github.com/owentemple/TED-talks/blob/master/data/transcripts.csv))
