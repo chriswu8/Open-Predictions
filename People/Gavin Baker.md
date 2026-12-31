@@ -6,13 +6,14 @@ Founder and chief investment officer of the investment firm Atreides Management 
 
 ## Track record
 
-As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 3 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-31: 0 correct, 1 partly correct, 0 wrong, 3 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2019-11-26 | [Most people spend most waking hours in virtual worlds](../Predictions/Gavin%20Baker/2019-11-26%20-%20Most%20people%20spend%20most%20waking%20hours%20in%20virtual%20worlds.md) | open |
 | 2024-08-27 | [Giant data centers built in shale gas fields](../Predictions/Gavin%20Baker/2024-08-27%20-%20Giant%20data%20centers%20built%20in%20shale%20gas%20fields.md) | open |
 | 2025-12-09 | [Data centers in space are the biggest event by 2029](../Predictions/Gavin%20Baker/2025-12-09%20-%20Data%20centers%20in%20space%20are%20the%20biggest%20event%20by%202029.md) | open |
+| 2025-12-09 | [First Blackwell-trained AI model comes from xAI in early 2026](../Predictions/Gavin%20Baker/2025-12-09%20-%20First%20Blackwell-trained%20AI%20model%20comes%20from%20xAI%20in%20early%202026.md) | partly correct |
 
 ## Sources
 
