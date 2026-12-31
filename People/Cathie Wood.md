@@ -6,11 +6,12 @@ Founder and chief executive of the investment firm ARK Invest ([episode transcri
 
 ## Track record
 
-As of 2026-12-31: 0 correct, 0 partly correct, 1 wrong, 0 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-31: 0 correct, 0 partly correct, 2 wrong, 0 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2018-07-31 | [Average electric car cheaper than a Toyota Camry by 2022](../Predictions/Cathie%20Wood/2018-07-31%20-%20Average%20electric%20car%20cheaper%20than%20a%20Toyota%20Camry%20by%202022.md) | wrong |
+| 2018-07-31 | [World oil demand peaks by 2021](../Predictions/Cathie%20Wood/2018-07-31%20-%20World%20oil%20demand%20peaks%20by%202021.md) | wrong |
 
 ## Sources
 
