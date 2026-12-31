@@ -6,11 +6,12 @@ Founder of the investment firm Octahedron Capital ([episode transcript](https://
 
 ## Track record
 
-As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-31: 0 correct, 0 partly correct, 1 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2021-01-05 | [Amazon worth 3 to 4 trillion dollars by 2031](../Predictions/Ram%20Parameswaran/2021-01-05%20-%20Amazon%20worth%203%20to%204%20trillion%20dollars%20by%202031.md) | open |
+| 2021-01-05 | [ByteDance sells shares to the public in 2022](../Predictions/Ram%20Parameswaran/2021-01-05%20-%20ByteDance%20sells%20shares%20to%20the%20public%20in%202022.md) | wrong |
 
 ## Sources
 
