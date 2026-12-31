@@ -6,12 +6,13 @@ Investor and co-creator of Mosaic, the first widely used web browser. He co-foun
 
 ## Track record
 
-As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 3 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2025-01-26 | [Ten times more coding jobs in 10 years](../Predictions/Marc%20Andreessen/2025-01-26%20-%20Ten%20times%20more%20coding%20jobs%20in%2010%20years.md) | open |
 | 2025-02-11 | [AI doctor and lawyer for everyone by 2030](../Predictions/Marc%20Andreessen/2025-02-11%20-%20AI%20doctor%20and%20lawyer%20for%20everyone%20by%202030.md) | open |
+| 2025-02-11 | [Robots take off within a few years](../Predictions/Marc%20Andreessen/2025-02-11%20-%20Robots%20take%20off%20within%20a%20few%20years.md) | open |
 
 ## Sources
 
