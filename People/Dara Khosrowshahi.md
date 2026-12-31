@@ -6,11 +6,12 @@ Chief executive of Uber, and before that of Expedia ([episode transcript](https:
 
 ## Track record
 
-As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-31: 1 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2026-06-03 | [Drone deliveries of food reach large scale by 2031](../Predictions/Dara%20Khosrowshahi/2026-06-03%20-%20Drone%20deliveries%20of%20food%20reach%20large%20scale%20by%202031.md) | open |
+| 2026-06-03 | [Uber robotaxi pilot in London before the end of 2026](../Predictions/Dara%20Khosrowshahi/2026-06-03%20-%20Uber%20robotaxi%20pilot%20in%20London%20before%20the%20end%20of%202026.md) | correct |
 
 ## Sources
 
