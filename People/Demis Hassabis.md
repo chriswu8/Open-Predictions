@@ -6,11 +6,12 @@ Head of Google DeepMind and Nobel Prize winner ([episode introduction](https://g
 
 ## Track record
 
-As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-31: 1 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2025-01-23 | [Computer model of a living cell by 2030](../Predictions/Demis%20Hassabis/2025-01-23%20-%20Computer%20model%20of%20a%20living%20cell%20by%202030.md) | open |
+| 2025-01-23 | [Early AI agents arrive in 2025](../Predictions/Demis%20Hassabis/2025-01-23%20-%20Early%20AI%20agents%20arrive%20in%202025.md) | correct |
 | 2025-07-23 | [Even chance of human-level AI by 2030](../Predictions/Demis%20Hassabis/2025-07-23%20-%20Even%20chance%20of%20human-level%20AI%20by%202030.md) | open |
 
 ## Sources
