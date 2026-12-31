@@ -6,11 +6,12 @@ Chief executive of GitHub at the time of the interview ([episode transcript](htt
 
 ## Track record
 
-As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2026-12-31: 0 correct, 0 partly correct, 0 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2024-07-24 | [AI writes 80 percent of code by 2027](../Predictions/Thomas%20Dohmke/2024-07-24%20-%20AI%20writes%2080%20percent%20of%20code%20by%202027.md) | open |
+| 2024-07-24 | [A billion people write software by 2030](../Predictions/Thomas%20Dohmke/2024-07-24%20-%20A%20billion%20people%20write%20software%20by%202030.md) | open |
 
 ## Sources
 
