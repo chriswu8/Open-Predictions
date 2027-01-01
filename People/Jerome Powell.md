@@ -6,7 +6,7 @@ Chair of the US Federal Reserve when these predictions were made ([hearing recor
 
 ## Track record
 
-As of 2027-01-01: 7 correct, 0 partly correct, 1 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2027-01-01: 7 correct, 0 partly correct, 1 wrong, 2 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ As of 2027-01-01: 7 correct, 0 partly correct, 1 wrong, 1 open. These are select
 | 2022-03-02 | [Fed raises interest rates in two weeks and several times in 2022](../Predictions/Jerome%20Powell/2022-03-02%20-%20Fed%20raises%20interest%20rates%20in%20two%20weeks%20and%20several%20times%20in%202022.md) | correct |
 | 2022-06-23 | [Inflation gets much closer to 2 percent within two years](../Predictions/Jerome%20Powell/2022-06-23%20-%20Inflation%20gets%20much%20closer%20to%202%20percent%20within%20two%20years.md) | correct |
 | 2023-06-21 | [New bank rules have little effect on lending for a year or two](../Predictions/Jerome%20Powell/2023-06-21%20-%20New%20bank%20rules%20have%20little%20effect%20on%20lending%20for%20a%20year%20or%20two.md) | correct |
+| 2023-06-21 | [The dollar stays the main world currency for some time](../Predictions/Jerome%20Powell/2023-06-21%20-%20The%20dollar%20stays%20the%20main%20world%20currency%20for%20some%20time.md) | open |
 | 2023-06-22 | [Job market cools and inflation falls in late 2023](../Predictions/Jerome%20Powell/2023-06-22%20-%20Job%20market%20cools%20and%20inflation%20falls%20in%20late%202023.md) | correct |
 | 2024-03-06 | [Fed starts cutting interest rates in 2024](../Predictions/Jerome%20Powell/2024-03-06%20-%20Fed%20starts%20cutting%20interest%20rates%20in%202024.md) | correct |
 | 2024-03-07 | [New capital rule for large banks finished in 2024](../Predictions/Jerome%20Powell/2024-03-07%20-%20New%20capital%20rule%20for%20large%20banks%20finished%20in%202024.md) | wrong |
