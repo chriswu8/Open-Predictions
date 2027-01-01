@@ -10,7 +10,7 @@ Most of his predictions are dates for his own companies' products, so he partly 
 
 ## Track record
 
-As of 2026-12-29: 2 correct, 0 partly correct, 7 wrong, 9 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2027-01-01: 2 correct, 0 partly correct, 8 wrong, 8 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ As of 2026-12-29: 2 correct, 0 partly correct, 7 wrong, 9 open. These are select
 | 2024-09-22 | [Five uncrewed Starships to Mars in two years](../Predictions/Elon%20Musk/2024-09-22%20-%20Five%20uncrewed%20Starships%20to%20Mars%20in%20two%20years.md) | wrong |
 | 2025-07-23 | [Robotaxis for half the US population in 2025](../Predictions/Elon%20Musk/2025-07-23%20-%20Robotaxis%20for%20half%20the%20US%20population%20in%202025.md) | wrong |
 | 2025-07-23 | [100,000 Optimus robots a month by 2030](../Predictions/Elon%20Musk/2025-07-23%20-%20100,000%20Optimus%20robots%20a%20month%20by%202030.md) | open |
-| 2026-01-06 | [AGI in 2026](../Predictions/Elon%20Musk/2026-01-06%20-%20AGI%20in%202026.md) | open |
+| 2026-01-06 | [AGI in 2026](../Predictions/Elon%20Musk/2026-01-06%20-%20AGI%20in%202026.md) | wrong |
 | 2026-01-06 | [AI exceeds all human intelligence combined by 2030](../Predictions/Elon%20Musk/2026-01-06%20-%20AI%20exceeds%20all%20human%20intelligence%20combined%20by%202030.md) | open |
 | 2026-12-03 | [Tesla self-driving works everywhere on Earth in 2027](../Predictions/Elon%20Musk/2026-12-03%20-%20Tesla%20self-driving%20works%20everywhere%20on%20Earth%20in%202027.md) | open |
 | 2026-12-06 | [Starship lands on Mars within six years](../Predictions/Elon%20Musk/2026-12-06%20-%20Starship%20lands%20on%20Mars%20within%20six%20years.md) | open |
