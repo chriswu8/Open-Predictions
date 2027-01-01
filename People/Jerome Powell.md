@@ -6,14 +6,16 @@ Chair of the US Federal Reserve when these predictions were made ([hearing recor
 
 ## Track record
 
-As of 2027-01-01: 2 correct, 0 partly correct, 0 wrong, 0 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2027-01-01: 3 correct, 0 partly correct, 0 wrong, 0 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
 | 2021-12-01 | [Inflation comes down meaningfully in the second half of 2022](../Predictions/Jerome%20Powell/2021-12-01%20-%20Inflation%20comes%20down%20meaningfully%20in%20the%20second%20half%20of%202022.md) | correct |
 | 2022-03-02 | [Fed raises interest rates in two weeks and several times in 2022](../Predictions/Jerome%20Powell/2022-03-02%20-%20Fed%20raises%20interest%20rates%20in%20two%20weeks%20and%20several%20times%20in%202022.md) | correct |
+| 2022-06-23 | [Inflation gets much closer to 2 percent within two years](../Predictions/Jerome%20Powell/2022-06-23%20-%20Inflation%20gets%20much%20closer%20to%202%20percent%20within%20two%20years.md) | correct |
 
 ## Sources
 
 - [US House hearing: Oversight of the Treasury Department's and Federal Reserve's Pandemic Response](https://www.govinfo.gov/app/details/CHRG-117hhrg46301), 2021-12-01 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/117_house_46301.txt))
 - [US House hearing: Monetary Policy and the State of the Economy](https://www.govinfo.gov/app/details/CHRG-117hhrg47131), 2022-03-02 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/117_house_47131.txt))
+- [US House hearing: Monetary Policy and the State of the Economy](https://www.govinfo.gov/app/details/CHRG-117hhrg48333), 2022-06-23 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/117_house_48333.txt))
