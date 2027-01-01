@@ -1,0 +1,17 @@
+# Jerome Powell
+
+## Background
+
+Chair of the US Federal Reserve when these predictions were made ([hearing record](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/117_house_46301.txt)).
+
+## Track record
+
+As of 2027-01-01: 1 correct, 0 partly correct, 0 wrong, 0 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+
+| Made public | Prediction | Status |
+| --- | --- | --- |
+| 2021-12-01 | [Inflation comes down meaningfully in the second half of 2022](../Predictions/Jerome%20Powell/2021-12-01%20-%20Inflation%20comes%20down%20meaningfully%20in%20the%20second%20half%20of%202022.md) | correct |
+
+## Sources
+
+- [US House hearing: Oversight of the Treasury Department's and Federal Reserve's Pandemic Response](https://www.govinfo.gov/app/details/CHRG-117hhrg46301), 2021-12-01 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/117_house_46301.txt))
