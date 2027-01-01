@@ -6,7 +6,7 @@
 - Expected by: 2026-12-31
 - Source: [Lex Fridman Podcast: #490 – State of AI in 2026: LLMs, Coding, Scaling Laws, China, Agents, GPUs, AGI](https://lexfridman.com/ai-sota-2026), at about 0:02:53. Wording checked in [the show's official transcript](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2026-02-01_ai-sota-2026.txt). The recording itself was not listened to
 - Model: none recorded
-- Status: open
+- Status: correct ([evaluation](../../Evaluations/2027-01-01%20-%20Sebastian%20Raschka%20-%20No%20company%20has%20AI%20technology%20that%20others%20lack%20in%202026.md))
 
 ## Quote
 
