@@ -6,7 +6,7 @@
 - Expected by: 2026-12-31
 - Source: [Lex Fridman Podcast: #490 – State of AI in 2026: LLMs, Coding, Scaling Laws, China, Agents, GPUs, AGI](https://lexfridman.com/ai-sota-2026), at about 0:07:24. Wording checked in [the show's official transcript](https://github.com/RyTheGuy1/lexfridman-transcripts/blob/main/transcripts/2026-02-01_ai-sota-2026.txt). The recording itself was not listened to
 - Model: none recorded
-- Status: open
+- Status: correct ([evaluation](../../Evaluations/2027-01-01%20-%20Nathan%20Lambert%20-%20More%20makers%20of%20open%20AI%20models%20in%202026.md))
 
 ## Quote
 
