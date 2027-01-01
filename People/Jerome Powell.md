@@ -6,7 +6,7 @@ Chair of the US Federal Reserve when these predictions were made ([hearing recor
 
 ## Track record
 
-As of 2027-01-01: 5 correct, 0 partly correct, 0 wrong, 0 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+As of 2027-01-01: 6 correct, 0 partly correct, 0 wrong, 0 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
 
 | Made public | Prediction | Status |
 | --- | --- | --- |
@@ -15,6 +15,7 @@ As of 2027-01-01: 5 correct, 0 partly correct, 0 wrong, 0 open. These are select
 | 2022-06-23 | [Inflation gets much closer to 2 percent within two years](../Predictions/Jerome%20Powell/2022-06-23%20-%20Inflation%20gets%20much%20closer%20to%202%20percent%20within%20two%20years.md) | correct |
 | 2023-06-21 | [New bank rules have little effect on lending for a year or two](../Predictions/Jerome%20Powell/2023-06-21%20-%20New%20bank%20rules%20have%20little%20effect%20on%20lending%20for%20a%20year%20or%20two.md) | correct |
 | 2023-06-22 | [Job market cools and inflation falls in late 2023](../Predictions/Jerome%20Powell/2023-06-22%20-%20Job%20market%20cools%20and%20inflation%20falls%20in%20late%202023.md) | correct |
+| 2024-03-06 | [Fed starts cutting interest rates in 2024](../Predictions/Jerome%20Powell/2024-03-06%20-%20Fed%20starts%20cutting%20interest%20rates%20in%202024.md) | correct |
 
 ## Sources
 
@@ -23,3 +24,4 @@ As of 2027-01-01: 5 correct, 0 partly correct, 0 wrong, 0 open. These are select
 - [US House hearing: Monetary Policy and the State of the Economy](https://www.govinfo.gov/app/details/CHRG-117hhrg48333), 2022-06-23 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/117_house_48333.txt))
 - [US Senate hearing: The Semiannual Monetary Policy Report to the Congress](https://www.govinfo.gov/app/details/CHRG-118shrg57195), 2023-06-22 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/118_senate_57195.txt))
 - [US House hearing: The Federal Reserve's Semi-Annual Monetary Policy Report](https://www.govinfo.gov/app/details/CHRG-118hhrg53199), 2023-06-21 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/118_house_53199.txt))
+- [US House hearing: The Federal Reserve's Semi-Annual Monetary Policy Report](https://www.govinfo.gov/app/details/CHRG-118hhrg56348), 2024-03-06 ([transcript](https://github.com/lucy-yerimhong/DS5001-final-project/blob/main/data/raw/118_house_56348.txt))
