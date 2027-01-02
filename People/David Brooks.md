@@ -1,0 +1,17 @@
+# David Brooks
+
+## Background
+
+Writer at The Atlantic and regular political commentator on PBS NewsHour ([episode transcript](https://github.com/sanphist/pbs-newshour/blob/main/index.html)).
+
+## Track record
+
+As of 2027-01-02: 0 correct, 0 partly correct, 0 wrong, 1 open. These are selected predictions, not a full record, so the counts are not an accuracy rate.
+
+| Made public | Prediction | Status |
+| --- | --- | --- |
+| 2026-06-26 | [Israel splits Democrats in the 2028 presidential race](../Predictions/David%20Brooks/2026-06-26%20-%20Israel%20splits%20Democrats%20in%20the%202028%20presidential%20race.md) | open |
+
+## Sources
+
+- [PBS NewsHour: Brooks and Capehart on progressive Democrats winning primaries](https://www.pbs.org/newshour/show/brooks-and-capehart-on-progressive-democrats-winning-primaries), 2026-06-26 ([transcript](https://github.com/sanphist/pbs-newshour/blob/main/index.html))
